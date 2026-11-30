@@ -21,7 +21,8 @@ this will create a directory called `ml4md-jb` with all of the source files.
 
 Large instructor-only simulation outputs (the `Week-NN/reference_runs/` folders, about 1 GB in total) are stored with [Git LFS](https://git-lfs.com). A normal clone skips them (see `.lfsconfig`) and leaves small pointer files in their place. To download them, install Git LFS and run:\
 `git lfs install`\
-`git lfs pull --include="**/reference_runs/**"`
+`git lfs pull --include="**/reference_runs/**" --exclude=""`\
+(the empty `--exclude` overrides the default skip in `.lfsconfig`; narrow `--include` to e.g. `"Week-03/reference_runs/**"` to fetch one week).
 
 To add new reference data, put it in a `Week-NN/reference_runs/` folder; `.gitattributes` sends it to LFS automatically.
 
