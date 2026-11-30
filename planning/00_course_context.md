@@ -6,6 +6,7 @@ Read this first. Each `weekNN_*.md` file is written to be handed to a separate p
 
 - **Course:** BMB 961, *Machine Learning for Molecular Dynamics*, Michigan State University, Spring 2027.
 - **Instructors:** Josh Vermaas, Alex Dickson, Michael Feig.
+- **Guest lecturer:** Dylan Anstine (MSU Chemical Engineering and Materials Science; AIMNet2) gives the Week 7 Tuesday lecture (Mar 2) on ML force fields. The Week 7 lab stays with the instructors.
 - **Meetings:**
   - Lecture: Tue 3:00–3:50 PM, Molecular Plant Sciences Building 1030. Students bring laptops.
   - Lab: Thu 2:00–4:00 PM, Biochemistry Building 202 (computer suite). The BMB 202 Linux machines are old and serve as browser terminals into ICER. The one exception is the instructors' existing VMD2 container, which also runs locally on these workstations.
@@ -23,7 +24,7 @@ Read this first. Each `weekNN_*.md` file is written to be handed to a separate p
 | 4 | Feb 9 / 11 | ML basics, training, autograd (forces as gradients) | `week04_ml_basics.md` |
 | 5 | Feb 16 / 18 | Architectures: GNNs, equivariance, attention | `week05_architectures.md` |
 | 6 | Feb 23 / 25 | Biomolecular simulation with OpenMM 8; **campaign launch** | `week06_biomolecular_md.md` |
-| 7 | Mar 2 / 4 | ML force fields: BP/ANI → equivariant MLIPs → foundation models, ML/MM | `week07_ml_force_fields.md` |
+| 7 | Mar 2 / 4 | ML force fields: BP/ANI → equivariant MLIPs → foundation models, ML/MM (Tue lecture: guest, Dylan Anstine) | `week07_ml_force_fields.md` |
 | — | Mar 6–14 | Spring break (campaign keeps running) | — |
 | 8 | Mar 16 / 18 | Analysis: convergence, TICA, MSMs, VAMPnets, on campaign data | `week08_analysis_msm.md` |
 | 9 | Mar 23 / 25 | Structure prediction: AF2 → AF3 and co-folding (**proposal due**) | `week09_structure_prediction.md` |
@@ -118,7 +119,7 @@ Where it appears:
 | Week | Use |
 |---|---|
 | 8 | Optional: BioEmu2 time-lagged trajectories → MSM, compared with the MSM from the team's MD (kinetics, not just populations) |
-| 9 | BioEmu2 structure prediction alongside AF3/Boltz; single structure vs. ensemble |
+| 9 | Not used (decided Nov 25, 2026). The lecture points ahead to Week 10: single AF3/Boltz structures and MSA-subsampled states are not a Boltzmann ensemble |
 | 10 | **Main comparison:** aSAM/aSAMt and BioEmu2 ensembles vs. the team's campaign MD and the Lindorff-Larsen reference |
 | 11–14 | Projects, e.g. aSAMt temperature series vs. MD at several temperatures; BioEmu2 on a protein–ligand or nucleic-acid system |
 
@@ -142,19 +143,16 @@ Instructors should precompute aSAM and BioEmu2 ensembles for every menu system o
    - Sessions longer than 4 h are not needed in lab; the 4 h limit matters only for the campaign.
 
    The environment replaces the 2022 pins (Python 3.7/3.8, `cudatoolkit=10.0`, `openmm=7.6`, `condacolab`, `module load CUDA/10.0.130`). Weekly threads should list the packages they need rather than install ad hoc.
-2. **Molecular visualization in notebooks** (decide and test on ICER OnDemand in December).
-   - **NGLView** stays the default for trajectories, because it takes mdtraj/MDAnalysis objects directly and has a frame player.
-     - The 4.0.1 package has an open frontend-version bug; pin a combination that has been tested.
-     - Its JupyterLab extension must be installed in the *Jupyter server* environment that OnDemand launches, not only in the course kernel.
-   - **Mol\*** via ipymolstar or MolViewSpec for structure prediction (Week 9: pLDDT coloring, AF3 outputs), so students use the same viewer as RCSB and the AlphaFold DB.
-   - **py3Dmol** as the widget-free fallback, and for small generated ensembles (Week 10).
-   - **VMD2 is the primary viewer for full trajectories.**
-     - All three instructors know VMD, and a VMD2 container used in other courses already runs through ICER OnDemand and on the BMB 202 workstations.
-     - Use it for campaign trajectories (multi-µs, one file per segment), which are too large for browser widgets.
-     - It also gives students a standard tool for selections, alignment, RMSD/RMSF and rendering figures.
-     - Notebook widgets are for quick in-notebook views only. Always stride or subsample before viewing in a notebook.
-     - Point the course at the existing container rather than building a new install. Check that it reads the campaign output formats (DCD/XTC + PSF/PDB from CHARMM-GUI) and the course research-space paths.
-   - Wrap the chosen backend in one course helper (e.g. `view(traj, stride=...)`), so a broken widget can be swapped without editing every notebook.
+2. **Molecular visualization in notebooks: VMD-based notebooks are preferred over other tools** (decided Nov 2026).
+   - **VMD inside the course kernel is the default.** `import vmd` works in the course environment itself, next to mdtraj, MDAnalysis, OpenMM and NumPy 2, through the `vmd2-python` package (`environment/vmd2-python/`; built from the vmd2prototype tree, installed from the local channel beside `pixi.toml`).
+     - Notebooks render VMD views inline: off-screen OpenGL snapshots (EGL; GPU or software), Tachyon ray tracing for figures, and movies for trajectories. Selections, STRIDE secondary structure, alignment, RMSD/RMSF, SASA and VMD's plugins are available from the same kernel.
+     - No activation or environment variables are needed: the package sets VMD's defaults for every interpreter of the environment, so OnDemand kernels started from `<env>/bin/jupyter lab` work as they are.
+     - Trajectories go in from files or straight from an mdtraj object (copied into VMD's coordinate arrays; measured identical to loading the files). Rendering is fast enough for slider/rotate widgets: about 8 ms per 640×480 frame on a GPU, about 50 ms in software (Week 1 sEH trajectory, local tests).
+     - Weekly notebooks should use VMD for structure and trajectory views. A course helper (e.g. `show(traj, ...)`, `widget(traj)`, `movie(traj)`, `raytrace(...)`) keeps the notebooks short and the renderer swappable; to be written.
+     - Status: installed in the research-space environment (Nov 24-25, 2026) and checked on ICER as a student kernel would run it: on a GPU-less `amr` node like the OnDemand ones, off-screen rendering uses Mesa (software, ~1 s for the first snapshot); on V100 nodes it uses the GPU (56 ms). Details in `environment/ENVIRONMENT.md`. Not yet tried through the OnDemand web UI itself.
+   - **NGLView stays for Week 1** (the welcome lecture's sEH demo is left as it is) and as the fallback where in-browser mouse rotation is the point. The 4.0.1 package has an open frontend-version bug; its JupyterLab extension must be installed in the *Jupyter server* environment that OnDemand launches.
+   - **Mol\*** (ipymolstar) and **py3Dmol** remain installed but are no longer planned viewers. pLDDT colouring for Week 9 can be done in VMD (AF3/AF2 write pLDDT in the B-factor column).
+   - **Stand-alone VMD2 (GUI)** stays the tool for full campaign trajectories (multi-µs, one file per segment) in an OnDemand Interactive Desktop, where BMB 829 students already run VMD. Check that it reads the campaign formats (DCD/XTC + PSF/PDB from CHARMM-GUI) and the course research-space paths. Always stride or subsample before viewing a trajectory inside a notebook.
 3. **ICER:** add enrolled students to the `BMB_961_SS27_001` research-space group (no class Slurm account); research space for the environment, weights, shared data and fallback trajectories; template Slurm scripts **without** `--account`; optional lab reservation.
 4. **Syllabus / `intro.md`:**
    - instructors, rooms and dates;
@@ -176,7 +174,7 @@ Instructors should precompute aSAM and BioEmu2 ensembles for every menu system o
 - **Authoring conventions for every lecture notebook:**
   - Set each cell's `slideshow.slide_type` metadata explicitly (`slide`, `subslide`, `fragment`, `skip`, `notes`). In JupyterLab 4 this is set from the Property Inspector cell toolbar; notebook-level RISE options must be edited in the file's JSON metadata.
   - **Animations:** prefer matplotlib `FuncAnimation` rendered with `to_jshtml()`, or pre-rendered MP4/GIF files. These work live, in the static export and in the book. Use ipywidgets sliders and molecular viewers only where live interaction adds something, and accept that they need a kernel.
-  - Molecular views on slides follow the visualization plan (NGLView, Mol*, or a short movie rendered from VMD2). Large trajectories are shown as pre-rendered movies, not loaded live.
+  - Molecular views on slides follow the visualization plan: VMD renders (snapshots, ray-traced figures, movies) from the course kernel, which also survive the static export; NGLView only in Week 1. Large trajectories are shown as pre-rendered movies, not loaded live.
   - **Equation → code pairs** (audience conventions): the equation and its one-sentence explanation go on the slide; long implementation cells are `skip` or a `fragment` revealed after the equation. The full code stays in the book page.
   - **Fit to the room:** check font size and figure size at the projector resolution of MPS 1030, and keep the MathJax rendering legible.
   - Speaker notes go in `notes` cells, so the book page and the slide deck stay a single source.
@@ -184,28 +182,49 @@ Instructors should precompute aSAM and BioEmu2 ensembles for every menu system o
 
 ## Figure conventions (all notebooks, slides and solutions)
 
-Matplotlib's defaults, the 2022 notebooks, and AI-generated plotting code usually put a title on every plot and use lower-case axis labels. The course style is different:
+Matplotlib's defaults, the 2022 notebooks, and AI-generated plotting code usually put a title on every plot and use lower-case axis labels. The course style is different. These rules are implemented once in `shared/course_style.py`; the weeks must not invent their own variants.
 
-1. **No plot titles.** Do not call `ax.set_title()`, `plt.title()` or `fig.suptitle()`. What the figure shows goes in the surrounding text instead: the markdown cell before or after it in the book, or the slide heading in RISE. Panel letters (a, b, …) are allowed in multi-panel figures.
-2. **Sentence-case axis labels with units in parentheses:** capitalize only the first word, plus proper nouns, acronyms and symbols that are capitalized anyway. Examples:
+1. **No plot titles.** Do not call `ax.set_title()`, `plt.title()` or `fig.suptitle()`, including left-aligned "message" titles. What the figure shows goes in the surrounding text: the markdown cell before or after it in the book, or the slide heading in RISE.
+2. **Panel letters** in multi-panel figures come from `panel_letter(ax, "a")`: bold, lower case, top left. Do not write them with `set_title`.
+3. **Sentence-case axis labels with units in parentheses.** Capitalize only the first word, plus proper nouns, acronyms and symbols that are capitalized anyway. Examples:
    - `Time (ns)`, not `time (ns)` or `Time (Ns)`;
    - `Potential energy (kcal/mol)`;
-   - `Distance from center (Å)`;
    - `RMSD (Å)`;
-   - `Radial distribution function, g(r)`;
-   - `Implied timescale (ns)`;
-   - `Temperature (K)`.
-
-   Dimensionless quantities get no unit, or `(reduced units)` in the LJ argon lab.
-3. **Legends, colorbar labels and annotations** follow the same sentence case (`Velocity Verlet`, `Explicit Euler`, `Langevin thermostat`; method names keep their capitals).
-4. **Units always appear** and match the units stated in the notebook text (see audience conventions). A label without units counts as an error in solutions.
-5. **The same rules apply to animations** (`FuncAnimation` frames), VMD2-rendered movies with overlaid text, and generated figures in slides.
+   - `φ (degrees)` (a label may start with a symbol);
+   - `Implied timescale (ns)`.
+4. **Quantities without units:**
+   - Counts and indices have no unit: `Training step`, `Frame`, `Number of neighbors`.
+   - Ratios have no unit: `Folded fraction`, `Classifier accuracy`.
+   - LJ quantities use `(reduced units)`.
+   - A named function uses `Name, symbol`, e.g. `Radial distribution function, g(r)`.
+   - Every other label has a unit that matches the notebook text (see audience conventions).
+5. **Legends, colorbar labels and annotations** use the same sentence case (`Velocity Verlet`, `Explicit Euler`, `Langevin thermostat`). Colorbar labels need units.
+6. **Colors:**
+   - The Okabe-Ito qualitative cycle (the default after `apply_course_style()`; `OKABE_ITO[i]` when a specific color is needed).
+   - `viridis` for sequential maps; `RdBu_r` for diverging maps centered on zero.
+   - Neutral grays for reference lines, backgrounds and de-emphasized elements.
+   - No other hard-coded palettes.
+7. **Sizes come from the style, not from per-notebook overrides:**
+   - `apply_course_style()` for labs, solutions, audits and book pages;
+   - `apply_course_style("slides")` for lecture notebooks presented with RISE (larger text for the MPS 1030 projector).
+   - Do not add `rcParams.update(...)` or per-call `fontsize=` overrides except for annotations inside a plot.
+8. **The same rules apply to animations** (`FuncAnimation` frames), VMD renders with overlaid text, and generated figures in slides.
 
 Implementation:
-- Ship one course style helper with the course environment, e.g. `course_style.py` with `apply_course_style()` and/or a `ml4md.mplstyle`. It sets font sizes legible on the MPS 1030 projector and the other defaults. Matplotlib styles cannot remove titles or fix label case, so rules 1–2 are enforced by review, not by the style file.
-- Add a short check to each thread's review step: no `set_title`/`suptitle` calls, and every `set_xlabel`/`set_ylabel` string is in sentence case with units.
-- Give students the same rules in the lab instructions. Plot quality counts in grading, and fixing AI-generated titles and labels is a small but real part of reviewing generated code.
-- When reusing 2022 notebooks, strip existing titles and recase existing labels while porting.
+- **One canonical file,** `shared/course_style.py`, provides:
+  - `apply_course_style(context="notebook"|"slides")`;
+  - `panel_letter(ax, letter)`;
+  - `check_figure(fig, unitless=())`;
+  - `OKABE_ITO`, `SEQUENTIAL_CMAP`, `DIVERGING_CMAP`.
+- **Weekly copies** are generated by `python shared/sync_shared.py` into every `Week-NN/` folder, so each notebook imports the copy next to it (`from course_style import apply_course_style, check_figure, panel_letter`). Each copy carries a "generated — do not edit" header.
+- Run `python shared/sync_shared.py --check` before committing. Do not edit weekly copies, and do not import another week's copy via `sys.path`.
+- **`check_figure(fig)`** returns an empty list for a conforming figure. It flags titles, suptitles, label case, missing units (axes and colorbars) and Title Case in legends. Quantities without units that its built-in list does not recognize are passed explicitly: `check_figure(fig, unitless=["Q"])`. Run it on every figure in solutions, keys and lecture notebooks.
+- **Grading (one rule for all weeks):**
+  - Figure conventions are graded inside the part where the figure appears: −1 point per non-conforming figure, at most −5 per notebook.
+  - Graders use `check_figure` output as the reference.
+  - Week-specific content requirements (e.g. a y = x line on parity plots) stay in the weekly rubrics.
+- Give students the same rules in lab instructions. Fixing AI-generated titles and labels is a small but real part of reviewing generated code.
+- When reusing 2022 notebooks, strip titles and recase labels while porting.
 
 ## Conventions for the weekly threads
 
@@ -220,4 +239,5 @@ Implementation:
 - Put new material in `Week-NN/` folders numbered by the **2027** week. 2022 folder numbers differ; each weekly doc lists its source folders.
 - Follow the figure conventions above (no titles; sentence-case axis labels with units).
 - Use the units already set up in the 2022 labs (reduced LJ units with `pint` in the argon lab; OpenMM units in biomolecular labs) and state them in every notebook.
-- Solutions must not be published to the student-facing book.
+- Solutions and keys (`*-SOLUTIONS.ipynb`, `*-KEY.ipynb`, `instructor/`) are committed to the repo, as in 2022, but are never listed in `_toc.yml`, so they stay out of the student-facing book. The repo itself is browsable, so this hides solutions from casual readers rather than securing them.
+- Large instructor-only outputs (e.g. `Week-03/reference_runs/`) live on ICER under `/mnt/research/BMB_961_SS27_001/` and are gitignored, not committed.

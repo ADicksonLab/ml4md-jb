@@ -1,0 +1,52 @@
+{
+ "per_split": {
+  "train": {
+   "domains": 140,
+   "residues": 13328
+  },
+  "val": {
+   "domains": 30,
+   "residues": 2712
+  },
+  "test": {
+   "domains": 30,
+   "residues": 2806
+  }
+ },
+ "rmsf_median_A": 1.8001922369003296,
+ "rmsf_p95_A": 7.856741905212402,
+ "raw_A": {
+  "train_mean": {
+   "pearson_r": NaN,
+   "rmse": 2.300461769104004
+  },
+  "onehot_ridge": {
+   "pearson_r": 0.07832001149654388,
+   "rmse": 2.2969348430633545
+  },
+  "esm_ridge": {
+   "pearson_r": 0.5983455181121826,
+   "rmse": 1.9004751443862915,
+   "alpha": 1000,
+   "val_rmse": 3.192203998565674,
+   "fit_seconds": 0.02737736701965332
+  }
+ },
+ "zscore_within_domain": {
+  "train_mean": {
+   "pearson_r": NaN,
+   "rmse": 1.0
+  },
+  "onehot_ridge": {
+   "pearson_r": 0.16666269302368164,
+   "rmse": 0.9863970279693604
+  },
+  "esm_ridge": {
+   "pearson_r": 0.5912184715270996,
+   "rmse": 0.8066154718399048,
+   "alpha": 100,
+   "val_rmse": 0.7824955582618713,
+   "fit_seconds": 0.028064250946044922
+  }
+ }
+}

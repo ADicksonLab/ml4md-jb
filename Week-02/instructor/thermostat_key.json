@@ -1,0 +1,32 @@
+{
+ "A": {
+  "thermostat": "Bussi CSVR (tau = 0.5)",
+  "mean_K": 17.974396699608885,
+  "sd_K": 3.3445368628646177,
+  "canonical": true
+ },
+ "B": {
+  "thermostat": "velocity rescaling (every 200 steps)",
+  "mean_K": 18.041933720331066,
+  "sd_K": 1.1875003029963578,
+  "canonical": false
+ },
+ "C": {
+  "thermostat": "Berendsen (tau = 5.0)",
+  "mean_K": 18.058597998998557,
+  "sd_K": 1.9192353082734472,
+  "canonical": false
+ },
+ "D": {
+  "thermostat": "Langevin BAOAB (gamma = 1.0)",
+  "mean_K": 17.98005891994705,
+  "sd_K": 3.3303370573062443,
+  "canonical": true
+ },
+ "E": {
+  "thermostat": "Andersen (nu = 1.0 per atom per time unit)",
+  "mean_K": 17.804557361594792,
+  "sd_K": 3.271057119184509,
+  "canonical": true
+ }
+}

@@ -58,6 +58,20 @@ Tests that passed (`check_environment.py --gpu`, 32/32; plus ad-hoc runs):
 - Gotchas: the default ICER login shell loads a cURL module whose libraries break `curl` on some node types (installer purges modules); `sbatch` is shadowed on the gateway (submit via a dev node).
 - Still open: A100 BioEmu2 run (queued at time of writing), browser check of NGLView and MathJax, the Boltz environment, and the aSAM weights test.
 
+## vmd2-python: `import vmd` in the course kernel (added 2026-11-24)
+
+- Package `vmd2-python 2.1.0b3` (build `ha35fb5c_1`): headless VMD 2 module (`site-packages/vmd.so`, EGL off-screen rendering), VMD tree in `lib/vmd`, STRIDE (`lib/vmd/stride_LINUXAMD64`, from github.com/MDAnalysis/stride @ 867a5eb), plus conda-forge `tachyon`. Recipe and build script: `vmd2-python/` (see its README). Built from `~/git/vmd2prototype` (debian branch, 444b6bf + uncommitted Jupyter-module patches) against Python 3.12 / NumPy 2.4, with a glibc 2.28 sysroot (`vmd2-python/variants.yaml`).
+- Local channel `channel/` beside `pixi.toml`; **not in git** (VMD and STRIDE are academic licences). On ICER: `/mnt/research/BMB_961_SS27_001/env/channel`. `pixi.lock` names it by the resolved path `/mnt/ufs18/rs/BMB_961_SS27_001/env/channel`, so lock on ICER; rebuilding the package means `pixi update vmd2-python` there (a plain `pixi lock` keeps the locked build).
+- Lock change against the previous lock: two packages added (`vmd2-python`, `tachyon`), none removed or changed.
+- No activation needed: `site-packages/vmd2-python.pth` sets `VMDDIR`, `STRIDE_BIN`, `TACHYON_BIN` and `VMDDISPLAYDEVICE=OPENGLPBUFFER` (only if unset) for every interpreter of the environment.
+- First deployment failed: the package was built with conda-forge's newest sysroot (glibc 2.39), so `vmd.so` needed `GLIBC_2.38` and would not import on ICER (Ubuntu 22.04, glibc 2.35). Fixed by pinning the 2.28 sysroot (`vmd.so` now needs at most `GLIBC_2.22`; the package declares `__glibc >=2.28`).
+- **ICER checks (2026-11-25, `vmdcheck.py`, Week 1 sEH data from the research space, no activation):**
+  - `amr-232` (no GPU; same `amr`/`amd20` type as the OnDemand nodes amr-185/186): EGL bound Mesa llvmpipe (LLVM 15.0.7); STRIDE, snapshot (first render ~1 s) and Tachyon (0.6 s) all work.
+  - `nvl-003` (V100-SXM2): EGL bound the NVIDIA GPU; snapshot 56 ms, Tachyon 0.55 s.
+  - `nvf-009` (V100S node, CPU-only job): NVIDIA EGL; works.
+  - VMD and mdtraj read the same 1107 frames; STRIDE assignments identical on all nodes.
+- Backups on ICER: `env/pixi.{toml,lock}.bak-20261124-2336` (before), `.bak-20261124-2355` (after the first, broken build), `env/channel.bak-20261124-2355`.
+
 ## Remaining risks (partly superseded by the ICER results above)
 
 - **ICER itself.** No ICER access from here. Not verified: GPU driver version on class-eligible nodes (CUDA 12.9 builds need a recent driver, or CUDA minor-version compatibility), that `pixi` can be installed on the dev nodes, and that OnDemand accepts a pixi prefix. The ICER docs describe OnDemand Jupyter with "Conda Environment using Miniforge3 module" and a path such as `$RESEARCH_SPACE/envs/<name>`; the prefix here would be `/mnt/research/BMB_961_SS27_001/env/.pixi/envs/default`. If OnDemand rejects it, fallbacks: `conda create -p` from an exported spec, or a kernelspec with the "Default" location (then NGLView/RISE extensions would NOT load, because they must live in the Jupyter server environment).

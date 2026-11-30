@@ -23,7 +23,7 @@ Specific libraries or tools are listed in **bold**.
 
 - Repositories, packages and Google Colab
 - Introduction to Machine Learning (**`pytorch`**)
-- Hyperparameter optimization (**`skorch`**) 
+- Training, validation and hyperparameter selection; forces by automatic differentiation (**`pytorch`**)
 - Advanced ML architectures 
 - Structure prediction (**AlphaFold**) 
 - Molecular dynamics simulation 

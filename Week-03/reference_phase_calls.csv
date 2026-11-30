@@ -1,0 +1,51 @@
+cell,start,call,D,D_err,D_replica_err,density_cv,g_min1,T,rho,T_K,rho_g_cm3,g_peak,P,U_per_atom,dU_vs_fcc,seed_calls,borderline
+C01,fcc,liquid-vapour,0.16713,0.011052,0.0024641,14.337,4.3091,0.6,0.05,71.9,0.084,21.495,0.0057843,-2.3553,,liquid-vapour/liquid-vapour/liquid-vapour,
+C01,liquid,liquid-vapour,0.16964,0.0079996,0.0069116,12.607,4.4419,0.6,0.05,71.9,0.084,21.956,0.0055898,-2.3992,-0.043878,liquid-vapour/liquid-vapour/liquid-vapour,
+C02,fcc,liquid-vapour,0.044627,0.0011068,0.0010444,2.7496,0.96559,0.6,0.4,71.9,0.672,4.8689,-0.11552,-4.1457,,liquid-vapour/liquid-vapour/liquid-vapour,
+C02,liquid,liquid-vapour,0.0458,0.0008773,0.00098514,2.7241,0.96869,0.6,0.4,71.9,0.672,4.834,-0.11685,-4.1338,0.011894,liquid-vapour/liquid-vapour/liquid-vapour,
+C03,fcc,liquid,0.024646,0.00049651,0.00028908,0.28646,0.58223,0.6,0.8,71.9,1.344,3.0016,-0.454,-5.0787,,liquid/liquid/liquid,
+C03,liquid,liquid,0.026531,0.00050326,0.00065007,0.28487,0.59086,0.6,0.8,71.9,1.344,2.9894,-0.44082,-5.0769,0.0017668,liquid/liquid/liquid,
+C04,fcc,solid,1.8363e-07,3.42e-07,5.6425e-07,0.14386,0.18703,0.6,0.95,71.9,1.596,3.9383,-0.046221,-6.3031,,solid/solid/solid,
+C04,liquid,arrested,0.0011206,0.00037969,0.00026946,0.28214,0.36171,0.6,0.95,71.9,1.596,3.6703,1.1074,-6.099,0.20416,arrested/arrested/arrested,"non-diffusive but g_min1=0.36 >= 0.3 (hot or defective crystal, or glass)"
+C05,fcc,solid,1.4263e-07,1.7117e-07,1.9152e-07,0.12386,0.041079,0.6,1.05,71.9,1.764,4.9309,3.9551,-6.6161,,solid/solid/solid,
+C05,liquid,arrested,0.00022513,4.2953e-05,1.9233e-05,0.28716,0.23788,0.6,1.05,71.9,1.764,4.4482,5.677,-6.3293,0.28673,arrested/arrested/arrested,
+C06,fcc,liquid-vapour,0.45367,0.010109,0.0095798,2.9851,1.6595,0.75,0.05,89.8,0.084,5.7008,0.02229,-0.74118,,liquid-vapour/liquid-vapour/liquid-vapour,
+C06,liquid,liquid-vapour,0.46014,0.0077923,0.00818,2.5233,1.5675,0.75,0.05,89.8,0.084,5.3329,0.022526,-0.69423,0.046956,liquid-vapour/liquid-vapour/liquid-vapour,
+C07,fcc,liquid-vapour,0.094399,0.0022037,0.0009912,1.944,0.9833,0.75,0.4,89.8,0.672,3.6849,-0.076415,-3.5118,,liquid-vapour/liquid-vapour/liquid-vapour,density_cv=1.94 near 1.5
+C07,liquid,liquid-vapour,0.092925,0.0014788,0.0037164,1.9734,0.97124,0.75,0.4,89.8,0.672,3.6374,-0.075044,-3.5074,0.004413,liquid-vapour/liquid-vapour/liquid-vapour,density_cv=1.97 near 1.5
+C08,fcc,liquid,0.035615,0.00047548,0.00093441,0.2963,0.61874,0.75,0.8,89.8,1.344,2.8128,0.39924,-4.9232,,liquid/liquid/liquid,
+C08,liquid,liquid,0.036307,0.00065619,0.00031541,0.293,0.61342,0.75,0.8,89.8,1.344,2.8147,0.39444,-4.9244,-0.0012594,liquid/liquid/liquid,
+C09,fcc,solid,5.108e-07,5.0281e-07,7.6164e-07,0.15854,0.26927,0.75,0.95,89.8,1.596,3.629,1.0772,-6.1186,,solid/solid/solid,
+C09,liquid,arrested,0.0061356,0.00057661,0.001738,0.26582,0.43336,0.75,0.95,89.8,1.596,3.371,3.354,-5.7152,0.40338,arrested/arrested/arrested,"D=0.0061 within 2x of 0.01; non-diffusive but g_min1=0.43 >= 0.3 (hot or defective crystal, or glass)"
+C10,fcc,solid,-1.6363e-07,2.6633e-07,4.3466e-07,0.12875,0.086776,0.75,1.05,89.8,1.764,4.5123,5.1914,-6.4208,,solid/solid/solid,
+C10,liquid,arrested,0.00025048,5.1375e-05,3.7852e-05,0.25292,0.34281,0.75,1.05,89.8,1.764,4.0051,7.0334,-6.0956,0.32518,arrested/arrested/arrested,"non-diffusive but g_min1=0.34 >= 0.3 (hot or defective crystal, or glass)"
+C11,fcc,gas,0.6222,0.0065904,0.0062597,1.3923,1.1149,0.9,0.05,107.8,0.084,2.996,0.034088,-0.44057,,gas/gas/gas,density_cv=1.39 near 1.5
+C11,liquid,gas,0.61672,0.0081571,0.0065961,1.3742,1.1276,0.9,0.05,107.8,0.084,3.0632,0.033913,-0.44778,-0.0072112,gas/gas/gas,density_cv=1.37 near 1.5
+C12,fcc,liquid-vapour,0.17323,0.0023493,0.0016831,1.1684,0.91808,0.9,0.4,107.8,0.672,2.6451,-0.030255,-2.8453,,liquid-vapour/liquid-vapour/liquid-vapour,"density_cv=1.17 near 1.5; P=-0.030 < 0: two-phase by tension, weak separation (finite size)"
+C12,liquid,liquid-vapour,0.16485,0.0032108,0.0022255,1.1526,0.92421,0.9,0.4,107.8,0.672,2.655,-0.027515,-2.8477,-0.0024357,liquid-vapour/liquid-vapour/liquid-vapour,"density_cv=1.15 near 1.5; P=-0.028 < 0: two-phase by tension, weak separation (finite size)"
+C13,fcc,liquid,0.045914,0.00074573,0.00021092,0.29262,0.64169,0.9,0.8,107.8,1.344,2.6813,1.1797,-4.7815,,liquid/liquid/liquid,
+C13,liquid,liquid,0.0458,0.00064456,0.00035531,0.29103,0.64302,0.9,0.8,107.8,1.344,2.6825,1.1836,-4.7808,0.00072861,liquid/liquid/liquid,
+C14,fcc,solid,-8.5684e-08,7.0408e-07,6.5016e-07,0.17708,0.33942,0.9,0.95,107.8,1.596,3.396,2.2134,-5.9303,,solid/solid/solid,"non-diffusive but g_min1=0.34 >= 0.3 (hot or defective crystal, or glass)"
+C14,liquid,liquid,0.015873,0.00040155,0.00014989,0.27877,0.50323,0.9,0.95,107.8,1.596,3.2362,5.2056,-5.3835,0.5468,liquid/liquid/liquid,D=0.0159 within 2x of 0.01
+C15,fcc,solid,2.1375e-07,3.1796e-07,2.3387e-07,0.14094,0.13592,0.9,1.05,107.8,1.764,4.1803,6.4135,-6.2268,,solid/solid/solid,
+C15,liquid,arrested,0.0005841,6.2598e-05,0.00022875,0.28366,0.32515,0.9,1.05,107.8,1.764,3.798,8.3875,-5.8846,0.34221,arrested/arrested/arrested,"non-diffusive but g_min1=0.33 >= 0.3 (hot or defective crystal, or glass)"
+C16,fcc,supercritical,0.88074,0.0088892,0.012122,1.1121,1.0334,1.2,0.05,143.8,0.084,2.2179,0.051918,-0.35116,,supercritical/supercritical/supercritical,density_cv=1.11 near 1.5
+C16,liquid,supercritical,0.87651,0.0067302,0.0085843,1.1281,1.0357,1.2,0.05,143.8,0.084,2.219,0.052104,-0.35253,-0.0013652,supercritical/supercritical/supercritical,density_cv=1.13 near 1.5
+C17,fcc,supercritical,0.25543,0.0028274,0.0013688,0.67537,0.88364,1.2,0.4,143.8,0.672,2.049,0.19126,-2.401,,supercritical/supercritical/supercritical,
+C17,liquid,supercritical,0.25626,0.0028378,0.0030189,0.64437,0.88632,1.2,0.4,143.8,0.672,2.0364,0.19391,-2.3894,0.011599,supercritical/supercritical/supercritical,
+C18,fcc,supercritical,0.066461,0.00068516,0.0010301,0.29484,0.67592,1.2,0.8,143.8,1.344,2.5356,2.6132,-4.5202,,supercritical/supercritical/supercritical,
+C18,liquid,supercritical,0.065899,0.00058972,0.0011118,0.28659,0.67032,1.2,0.8,143.8,1.344,2.5338,2.5912,-4.5246,-0.0043363,supercritical/supercritical/supercritical,
+C19,fcc,solid,4.0314e-06,4.7325e-06,3.005e-06,0.17619,0.44077,1.2,0.95,143.8,1.596,3.0628,4.4972,-5.5449,,solid/solid/solid,"non-diffusive but g_min1=0.44 >= 0.3 (hot or defective crystal, or glass)"
+C19,liquid,supercritical,0.026748,0.0005276,0.00059863,0.27458,0.55342,1.2,0.95,143.8,1.596,2.974,7.511,-4.9843,0.5606,supercritical/supercritical/supercritical,
+C20,fcc,solid,5.5817e-07,2.9184e-07,2.9777e-07,0.15765,0.2381,1.2,1.05,143.8,1.764,3.6912,8.815,-5.8435,,solid/solid/solid,
+C20,liquid,arrested,0.0046804,0.00045068,0.0027736,0.28411,0.41431,1.2,1.05,143.8,1.764,3.3868,12.064,-5.2572,0.58624,arrested/arrested/supercritical,"non-diffusive but g_min1=0.41 >= 0.3 (hot or defective crystal, or glass); seeds disagree: arrested/arrested/supercritical"
+C21,fcc,supercritical,1.1871,0.010428,0.0051519,1.0402,1.0016,1.6,0.05,191.7,0.084,1.846,0.075183,-0.30594,,supercritical/supercritical/supercritical,
+C21,liquid,supercritical,1.1898,0.00981,0.0070266,1.0051,1.0028,1.6,0.05,191.7,0.084,1.8206,0.075069,-0.30358,0.0023649,supercritical/supercritical/supercritical,
+C22,fcc,supercritical,0.33678,0.0043068,0.0050412,0.56231,0.89292,1.6,0.4,191.7,0.672,1.8172,0.53444,-2.2196,,supercritical/supercritical/supercritical,
+C22,liquid,supercritical,0.33792,0.0038211,0.0022322,0.56853,0.89662,1.6,0.4,191.7,0.672,1.8126,0.53231,-2.2167,0.0028646,supercritical/supercritical/supercritical,
+C23,fcc,supercritical,0.094155,0.0013996,0.0018508,0.30469,0.70302,1.6,0.8,191.7,1.344,2.3706,4.3416,-4.2036,,supercritical/supercritical/supercritical,
+C23,liquid,supercritical,0.093419,0.00067588,0.00030336,0.30335,0.70816,1.6,0.8,191.7,1.344,2.3725,4.3613,-4.2007,0.0029496,supercritical/supercritical/supercritical,
+C24,fcc,supercritical,0.044749,0.00075657,0.00028239,0.28557,0.59301,1.6,0.95,191.7,1.596,2.7907,10.266,-4.5053,,supercritical/supercritical/supercritical,
+C24,liquid,supercritical,0.045543,0.0004862,0.00081624,0.28443,0.59803,1.6,0.95,191.7,1.596,2.7948,10.246,-4.5081,-0.0028047,supercritical/supercritical/supercritical,
+C25,fcc,solid,-2.5265e-08,7.7179e-07,8.9271e-08,0.18026,0.36039,1.6,1.05,191.7,1.764,3.319,11.979,-5.3315,,solid/solid/solid,"non-diffusive but g_min1=0.36 >= 0.3 (hot or defective crystal, or glass)"
+C25,liquid,supercritical,0.021771,0.00036832,0.00013836,0.27871,0.51252,1.6,1.05,191.7,1.764,3.1283,17.28,-4.3593,0.97219,supercritical/supercritical/supercritical,

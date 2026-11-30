@@ -1,0 +1,1421 @@
+{
+ "domains": [
+  {
+   "domain": "2c42A05",
+   "cath_superfamily": "3.30.70.20",
+   "cath_topology": "3.30.70",
+   "split": "val",
+   "n_res": 117
+  },
+  {
+   "domain": "1ux5A01",
+   "cath_superfamily": "1.10.12.30",
+   "cath_topology": "1.10.12",
+   "split": "test",
+   "n_res": 60
+  },
+  {
+   "domain": "3winE03",
+   "cath_superfamily": "2.60.120.1090",
+   "cath_topology": "2.60.120",
+   "split": "train",
+   "n_res": 110
+  },
+  {
+   "domain": "5tkyA03",
+   "cath_superfamily": "3.90.640.10",
+   "cath_topology": "3.90.640",
+   "split": "val",
+   "n_res": 84
+  },
+  {
+   "domain": "2hthB00",
+   "cath_superfamily": "2.30.29.30",
+   "cath_topology": "2.30.29",
+   "split": "train",
+   "n_res": 129
+  },
+  {
+   "domain": "3ed3B02",
+   "cath_superfamily": "3.40.30.10",
+   "cath_topology": "3.40.30",
+   "split": "train",
+   "n_res": 145
+  },
+  {
+   "domain": "2rnnA00",
+   "cath_superfamily": "1.10.720.30",
+   "cath_topology": "1.10.720",
+   "split": "train",
+   "n_res": 114
+  },
+  {
+   "domain": "3akoD00",
+   "cath_superfamily": "2.60.260.60",
+   "cath_topology": "2.60.260",
+   "split": "train",
+   "n_res": 76
+  },
+  {
+   "domain": "3tpqM02",
+   "cath_superfamily": "1.10.288.20",
+   "cath_topology": "1.10.288",
+   "split": "train",
+   "n_res": 57
+  },
+  {
+   "domain": "2wbrA00",
+   "cath_superfamily": "3.30.70.330",
+   "cath_topology": "3.30.70",
+   "split": "val",
+   "n_res": 89
+  },
+  {
+   "domain": "3zzoA00",
+   "cath_superfamily": "3.30.70.2800",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 93
+  },
+  {
+   "domain": "3o3mB02",
+   "cath_superfamily": "3.40.50.11890",
+   "cath_topology": "3.40.50",
+   "split": "val",
+   "n_res": 126
+  },
+  {
+   "domain": "3fgrA01",
+   "cath_superfamily": "2.10.70.60",
+   "cath_topology": "2.10.70",
+   "split": "test",
+   "n_res": 52
+  },
+  {
+   "domain": "2kieA00",
+   "cath_superfamily": "2.30.29.110",
+   "cath_topology": "2.30.29",
+   "split": "test",
+   "n_res": 124
+  },
+  {
+   "domain": "4i0xG00",
+   "cath_superfamily": "1.10.287.1060",
+   "cath_topology": "1.10.287",
+   "split": "train",
+   "n_res": 68
+  },
+  {
+   "domain": "4bdxA00",
+   "cath_superfamily": "2.10.25.10",
+   "cath_topology": "2.10.25",
+   "split": "test",
+   "n_res": 83
+  },
+  {
+   "domain": "1jndA02",
+   "cath_superfamily": "3.10.50.10",
+   "cath_topology": "3.10.50",
+   "split": "train",
+   "n_res": 94
+  },
+  {
+   "domain": "2k37A00",
+   "cath_superfamily": "1.20.5.950",
+   "cath_topology": "1.20.5",
+   "split": "val",
+   "n_res": 59
+  },
+  {
+   "domain": "4fe9A03",
+   "cath_superfamily": "2.60.40.3620",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 110
+  },
+  {
+   "domain": "2gy5A01",
+   "cath_superfamily": "2.60.40.10",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 99
+  },
+  {
+   "domain": "1lddA00",
+   "cath_superfamily": "1.10.10.10",
+   "cath_topology": "1.10.10",
+   "split": "train",
+   "n_res": 74
+  },
+  {
+   "domain": "2jrrA01",
+   "cath_superfamily": "2.60.260.40",
+   "cath_topology": "2.60.260",
+   "split": "val",
+   "n_res": 53
+  },
+  {
+   "domain": "2xevB00",
+   "cath_superfamily": "1.25.40.10",
+   "cath_topology": "1.25.40",
+   "split": "train",
+   "n_res": 124
+  },
+  {
+   "domain": "3nb0A03",
+   "cath_superfamily": "1.20.20.30",
+   "cath_topology": "1.20.20",
+   "split": "test",
+   "n_res": 90
+  },
+  {
+   "domain": "2fz0A00",
+   "cath_superfamily": "3.30.450.230",
+   "cath_topology": "3.30.450",
+   "split": "train",
+   "n_res": 149
+  },
+  {
+   "domain": "3o5zB00",
+   "cath_superfamily": "2.30.30.40",
+   "cath_topology": "2.30.30",
+   "split": "train",
+   "n_res": 78
+  },
+  {
+   "domain": "4m1xD00",
+   "cath_superfamily": "3.30.1360.240",
+   "cath_topology": "3.30.1360",
+   "split": "train",
+   "n_res": 72
+  },
+  {
+   "domain": "4nbzA00",
+   "cath_superfamily": "2.10.270.10",
+   "cath_topology": "2.10.270",
+   "split": "train",
+   "n_res": 136
+  },
+  {
+   "domain": "4ar0A00",
+   "cath_superfamily": "3.55.50.30",
+   "cath_topology": "3.55.50",
+   "split": "train",
+   "n_res": 128
+  },
+  {
+   "domain": "2l1tA00",
+   "cath_superfamily": "2.30.110.70",
+   "cath_topology": "2.30.110",
+   "split": "test",
+   "n_res": 109
+  },
+  {
+   "domain": "1ye9A03",
+   "cath_superfamily": "1.10.10.1060",
+   "cath_topology": "1.10.10",
+   "split": "train",
+   "n_res": 57
+  },
+  {
+   "domain": "5h9cA00",
+   "cath_superfamily": "1.10.287.210",
+   "cath_topology": "1.10.287",
+   "split": "val",
+   "n_res": 78
+  },
+  {
+   "domain": "1qwyA01",
+   "cath_superfamily": "2.40.50.290",
+   "cath_topology": "2.40.50",
+   "split": "train",
+   "n_res": 62
+  },
+  {
+   "domain": "2vqeR00",
+   "cath_superfamily": "4.10.640.10",
+   "cath_topology": "4.10.640",
+   "split": "train",
+   "n_res": 73
+  },
+  {
+   "domain": "1fjkA00",
+   "cath_superfamily": "1.20.5.290",
+   "cath_topology": "1.20.5",
+   "split": "test",
+   "n_res": 52
+  },
+  {
+   "domain": "2pp4A00",
+   "cath_superfamily": "1.20.120.1110",
+   "cath_topology": "1.20.120",
+   "split": "val",
+   "n_res": 107
+  },
+  {
+   "domain": "4uuwB02",
+   "cath_superfamily": "3.30.70.2860",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 74
+  },
+  {
+   "domain": "1f00I02",
+   "cath_superfamily": "2.60.40.1080",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 89
+  },
+  {
+   "domain": "3kp1E02",
+   "cath_superfamily": "1.10.8.1000",
+   "cath_topology": "1.10.8",
+   "split": "train",
+   "n_res": 70
+  },
+  {
+   "domain": "2hd0A01",
+   "cath_superfamily": "1.20.1280.150",
+   "cath_topology": "1.20.1280",
+   "split": "train",
+   "n_res": 78
+  },
+  {
+   "domain": "1jyoA00",
+   "cath_superfamily": "3.30.1460.10",
+   "cath_topology": "3.30.1460",
+   "split": "train",
+   "n_res": 130
+  },
+  {
+   "domain": "1n69B00",
+   "cath_superfamily": "1.10.225.10",
+   "cath_topology": "1.10.225",
+   "split": "train",
+   "n_res": 80
+  },
+  {
+   "domain": "3fg6A01",
+   "cath_superfamily": "3.40.20.10",
+   "cath_topology": "3.40.20",
+   "split": "train",
+   "n_res": 99
+  },
+  {
+   "domain": "4kksA03",
+   "cath_superfamily": "2.40.50.100",
+   "cath_topology": "2.40.50",
+   "split": "train",
+   "n_res": 72
+  },
+  {
+   "domain": "1n7oA03",
+   "cath_superfamily": "2.60.220.10",
+   "cath_topology": "2.60.220",
+   "split": "test",
+   "n_res": 85
+  },
+  {
+   "domain": "5b1aJ00",
+   "cath_superfamily": "4.10.91.10",
+   "cath_topology": "4.10.91",
+   "split": "test",
+   "n_res": 58
+  },
+  {
+   "domain": "3ihgA03",
+   "cath_superfamily": "3.40.30.120",
+   "cath_topology": "3.40.30",
+   "split": "test",
+   "n_res": 142
+  },
+  {
+   "domain": "1vclA03",
+   "cath_superfamily": "3.30.1750.10",
+   "cath_topology": "3.30.1750",
+   "split": "train",
+   "n_res": 148
+  },
+  {
+   "domain": "1au7A01",
+   "cath_superfamily": "1.10.260.40",
+   "cath_topology": "1.10.260",
+   "split": "val",
+   "n_res": 72
+  },
+  {
+   "domain": "3t3pB01",
+   "cath_superfamily": "3.30.1680.10",
+   "cath_topology": "3.30.1680",
+   "split": "train",
+   "n_res": 57
+  },
+  {
+   "domain": "2uvaG09",
+   "cath_superfamily": "3.10.129.50",
+   "cath_topology": "3.10.129",
+   "split": "test",
+   "n_res": 116
+  },
+  {
+   "domain": "1bmlC03",
+   "cath_superfamily": "3.10.20.150",
+   "cath_topology": "3.10.20",
+   "split": "train",
+   "n_res": 83
+  },
+  {
+   "domain": "2jh3A03",
+   "cath_superfamily": "3.30.1360.190",
+   "cath_topology": "3.30.1360",
+   "split": "train",
+   "n_res": 112
+  },
+  {
+   "domain": "3hugD00",
+   "cath_superfamily": "1.10.10.1320",
+   "cath_topology": "1.10.10",
+   "split": "train",
+   "n_res": 62
+  },
+  {
+   "domain": "1nnvA01",
+   "cath_superfamily": "3.10.450.140",
+   "cath_topology": "3.10.450",
+   "split": "train",
+   "n_res": 100
+  },
+  {
+   "domain": "2m4vA00",
+   "cath_superfamily": "2.20.28.270",
+   "cath_topology": "2.20.28",
+   "split": "train",
+   "n_res": 80
+  },
+  {
+   "domain": "2optB01",
+   "cath_superfamily": "1.10.10.60",
+   "cath_topology": "1.10.10",
+   "split": "train",
+   "n_res": 63
+  },
+  {
+   "domain": "4a2qA02",
+   "cath_superfamily": "1.10.533.10",
+   "cath_topology": "1.10.533",
+   "split": "train",
+   "n_res": 93
+  },
+  {
+   "domain": "1g71A02",
+   "cath_superfamily": "1.10.8.160",
+   "cath_topology": "1.10.8",
+   "split": "train",
+   "n_res": 108
+  },
+  {
+   "domain": "2qvaA02",
+   "cath_superfamily": "1.20.5.420",
+   "cath_topology": "1.20.5",
+   "split": "train",
+   "n_res": 53
+  },
+  {
+   "domain": "2c2nA02",
+   "cath_superfamily": "3.30.70.250",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 77
+  },
+  {
+   "domain": "3innA02",
+   "cath_superfamily": "3.30.1300.10",
+   "cath_topology": "3.30.1300",
+   "split": "train",
+   "n_res": 101
+  },
+  {
+   "domain": "1mswD04",
+   "cath_superfamily": "1.10.287.280",
+   "cath_topology": "1.10.287",
+   "split": "train",
+   "n_res": 78
+  },
+  {
+   "domain": "4aybL00",
+   "cath_superfamily": "3.30.1360.10",
+   "cath_topology": "3.30.1360",
+   "split": "train",
+   "n_res": 91
+  },
+  {
+   "domain": "1jvmB00",
+   "cath_superfamily": "1.10.287.70",
+   "cath_topology": "1.10.287",
+   "split": "train",
+   "n_res": 100
+  },
+  {
+   "domain": "1z5bB03",
+   "cath_superfamily": "3.30.230.10",
+   "cath_topology": "3.30.230",
+   "split": "train",
+   "n_res": 149
+  },
+  {
+   "domain": "4e79B01",
+   "cath_superfamily": "3.40.1390.10",
+   "cath_topology": "3.40.1390",
+   "split": "train",
+   "n_res": 99
+  },
+  {
+   "domain": "1s03H01",
+   "cath_superfamily": "3.30.1370.30",
+   "cath_topology": "3.30.1370",
+   "split": "val",
+   "n_res": 69
+  },
+  {
+   "domain": "4f87B00",
+   "cath_superfamily": "2.40.50.850",
+   "cath_topology": "2.40.50",
+   "split": "train",
+   "n_res": 62
+  },
+  {
+   "domain": "2pnjA02",
+   "cath_superfamily": "3.40.50.1400",
+   "cath_topology": "3.40.50",
+   "split": "test",
+   "n_res": 143
+  },
+  {
+   "domain": "1iieA00",
+   "cath_superfamily": "1.10.870.10",
+   "cath_topology": "1.10.870",
+   "split": "train",
+   "n_res": 75
+  },
+  {
+   "domain": "4llfD02",
+   "cath_superfamily": "2.60.40.4030",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 120
+  },
+  {
+   "domain": "2fhfA01",
+   "cath_superfamily": "2.60.40.1110",
+   "cath_topology": "2.60.40",
+   "split": "val",
+   "n_res": 130
+  },
+  {
+   "domain": "1y1aA01",
+   "cath_superfamily": "1.10.238.10",
+   "cath_topology": "1.10.238",
+   "split": "train",
+   "n_res": 96
+  },
+  {
+   "domain": "1vs5C01",
+   "cath_superfamily": "3.30.300.20",
+   "cath_topology": "3.30.300",
+   "split": "train",
+   "n_res": 91
+  },
+  {
+   "domain": "2losA00",
+   "cath_superfamily": "1.20.58.1140",
+   "cath_topology": "1.20.58",
+   "split": "val",
+   "n_res": 112
+  },
+  {
+   "domain": "5cn2A00",
+   "cath_superfamily": "2.60.40.1230",
+   "cath_topology": "2.60.40",
+   "split": "test",
+   "n_res": 115
+  },
+  {
+   "domain": "5f28C00",
+   "cath_superfamily": "3.40.1810.10",
+   "cath_topology": "3.40.1810",
+   "split": "val",
+   "n_res": 72
+  },
+  {
+   "domain": "2p84A01",
+   "cath_superfamily": "2.60.430.10",
+   "cath_topology": "2.60.430",
+   "split": "test",
+   "n_res": 60
+  },
+  {
+   "domain": "2jq3A00",
+   "cath_superfamily": "1.10.225.30",
+   "cath_topology": "1.10.225",
+   "split": "train",
+   "n_res": 79
+  },
+  {
+   "domain": "1d2dA00",
+   "cath_superfamily": "1.10.287.10",
+   "cath_topology": "1.10.287",
+   "split": "train",
+   "n_res": 56
+  },
+  {
+   "domain": "2kznA00",
+   "cath_superfamily": "2.170.150.20",
+   "cath_topology": "2.170.150",
+   "split": "train",
+   "n_res": 147
+  },
+  {
+   "domain": "4wj4A03",
+   "cath_superfamily": "3.30.1360.30",
+   "cath_topology": "3.30.1360",
+   "split": "train",
+   "n_res": 150
+  },
+  {
+   "domain": "1ldjA05",
+   "cath_superfamily": "4.10.1030.10",
+   "cath_topology": "4.10.1030",
+   "split": "train",
+   "n_res": 74
+  },
+  {
+   "domain": "1e8gA04",
+   "cath_superfamily": "1.10.45.10",
+   "cath_topology": "1.10.45",
+   "split": "train",
+   "n_res": 53
+  },
+  {
+   "domain": "3if8B02",
+   "cath_superfamily": "1.20.58.730",
+   "cath_topology": "1.20.58",
+   "split": "train",
+   "n_res": 100
+  },
+  {
+   "domain": "2ja9A01",
+   "cath_superfamily": "2.40.50.140",
+   "cath_topology": "2.40.50",
+   "split": "train",
+   "n_res": 83
+  },
+  {
+   "domain": "2eyqA05",
+   "cath_superfamily": "2.30.30.840",
+   "cath_topology": "2.30.30",
+   "split": "train",
+   "n_res": 59
+  },
+  {
+   "domain": "1utaA00",
+   "cath_superfamily": "3.30.70.1070",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 77
+  },
+  {
+   "domain": "2ziuA02",
+   "cath_superfamily": "1.10.150.670",
+   "cath_topology": "1.10.150",
+   "split": "train",
+   "n_res": 83
+  },
+  {
+   "domain": "2ltfA00",
+   "cath_superfamily": "3.10.350.10",
+   "cath_topology": "3.10.350",
+   "split": "train",
+   "n_res": 71
+  },
+  {
+   "domain": "3p9aF00",
+   "cath_superfamily": "1.10.132.80",
+   "cath_topology": "1.10.132",
+   "split": "train",
+   "n_res": 134
+  },
+  {
+   "domain": "2jv4A00",
+   "cath_superfamily": "2.20.70.10",
+   "cath_topology": "2.20.70",
+   "split": "test",
+   "n_res": 53
+  },
+  {
+   "domain": "2x2vA00",
+   "cath_superfamily": "1.20.20.10",
+   "cath_topology": "1.20.20",
+   "split": "train",
+   "n_res": 68
+  },
+  {
+   "domain": "3zo7B00",
+   "cath_superfamily": "3.30.70.1060",
+   "cath_topology": "3.30.70",
+   "split": "val",
+   "n_res": 94
+  },
+  {
+   "domain": "1xx9D00",
+   "cath_superfamily": "2.60.40.550",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 139
+  },
+  {
+   "domain": "2f48A03",
+   "cath_superfamily": "1.10.10.480",
+   "cath_topology": "1.10.10",
+   "split": "train",
+   "n_res": 75
+  },
+  {
+   "domain": "1tu1A00",
+   "cath_superfamily": "3.40.1000.10",
+   "cath_topology": "3.40.1000",
+   "split": "train",
+   "n_res": 144
+  },
+  {
+   "domain": "1wzaA02",
+   "cath_superfamily": "3.90.400.10",
+   "cath_topology": "3.90.400",
+   "split": "train",
+   "n_res": 64
+  },
+  {
+   "domain": "3rnvA00",
+   "cath_superfamily": "3.90.70.150",
+   "cath_topology": "3.90.70",
+   "split": "train",
+   "n_res": 123
+  },
+  {
+   "domain": "3oorA01",
+   "cath_superfamily": "3.10.28.10",
+   "cath_topology": "3.10.28",
+   "split": "test",
+   "n_res": 120
+  },
+  {
+   "domain": "3s6xC01",
+   "cath_superfamily": "2.10.25.80",
+   "cath_topology": "2.10.25",
+   "split": "train",
+   "n_res": 58
+  },
+  {
+   "domain": "3d4gE03",
+   "cath_superfamily": "2.60.40.3210",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 101
+  },
+  {
+   "domain": "3an1B07",
+   "cath_superfamily": "3.90.1170.50",
+   "cath_topology": "3.90.1170",
+   "split": "train",
+   "n_res": 123
+  },
+  {
+   "domain": "1pzrA00",
+   "cath_superfamily": "1.10.20.20",
+   "cath_topology": "1.10.20",
+   "split": "train",
+   "n_res": 60
+  },
+  {
+   "domain": "2o8lA02",
+   "cath_superfamily": "2.40.10.10",
+   "cath_topology": "2.40.10",
+   "split": "train",
+   "n_res": 101
+  },
+  {
+   "domain": "2ra1A02",
+   "cath_superfamily": "1.20.58.780",
+   "cath_topology": "1.20.58",
+   "split": "val",
+   "n_res": 68
+  },
+  {
+   "domain": "2rczA01",
+   "cath_superfamily": "2.30.42.10",
+   "cath_topology": "2.30.42",
+   "split": "train",
+   "n_res": 59
+  },
+  {
+   "domain": "2yz0A00",
+   "cath_superfamily": "3.10.110.10",
+   "cath_topology": "3.10.110",
+   "split": "train",
+   "n_res": 138
+  },
+  {
+   "domain": "1ja8A02",
+   "cath_superfamily": "2.40.500.20",
+   "cath_topology": "2.40.500",
+   "split": "train",
+   "n_res": 116
+  },
+  {
+   "domain": "4i5sA01",
+   "cath_superfamily": "1.10.8.500",
+   "cath_topology": "1.10.8",
+   "split": "val",
+   "n_res": 65
+  },
+  {
+   "domain": "2l25A00",
+   "cath_superfamily": "3.30.2000.20",
+   "cath_topology": "3.30.2000",
+   "split": "train",
+   "n_res": 141
+  },
+  {
+   "domain": "2nsfA02",
+   "cath_superfamily": "3.30.1050.20",
+   "cath_topology": "3.30.1050",
+   "split": "val",
+   "n_res": 81
+  },
+  {
+   "domain": "2hvrA03",
+   "cath_superfamily": "1.10.10.1810",
+   "cath_topology": "1.10.10",
+   "split": "val",
+   "n_res": 87
+  },
+  {
+   "domain": "1tu3J00",
+   "cath_superfamily": "1.20.5.730",
+   "cath_topology": "1.20.5",
+   "split": "val",
+   "n_res": 53
+  },
+  {
+   "domain": "2nn4A00",
+   "cath_superfamily": "1.10.287.760",
+   "cath_topology": "1.10.287",
+   "split": "train",
+   "n_res": 62
+  },
+  {
+   "domain": "3layF00",
+   "cath_superfamily": "1.20.120.1490",
+   "cath_topology": "1.20.120",
+   "split": "train",
+   "n_res": 78
+  },
+  {
+   "domain": "4dbgA00",
+   "cath_superfamily": "3.10.20.90",
+   "cath_topology": "3.10.20",
+   "split": "test",
+   "n_res": 82
+  },
+  {
+   "domain": "1lm8V01",
+   "cath_superfamily": "1.10.750.10",
+   "cath_topology": "1.10.750",
+   "split": "train",
+   "n_res": 52
+  },
+  {
+   "domain": "3kzxA02",
+   "cath_superfamily": "1.10.150.730",
+   "cath_topology": "1.10.150",
+   "split": "train",
+   "n_res": 62
+  },
+  {
+   "domain": "2fkiA00",
+   "cath_superfamily": "3.90.1150.30",
+   "cath_topology": "3.90.1150",
+   "split": "test",
+   "n_res": 118
+  },
+  {
+   "domain": "2eq5A02",
+   "cath_superfamily": "3.40.50.1860",
+   "cath_topology": "3.40.50",
+   "split": "train",
+   "n_res": 101
+  },
+  {
+   "domain": "2jn9A01",
+   "cath_superfamily": "2.40.30.80",
+   "cath_topology": "2.40.30",
+   "split": "train",
+   "n_res": 91
+  },
+  {
+   "domain": "1jw3A00",
+   "cath_superfamily": "3.55.10.10",
+   "cath_topology": "3.55.10",
+   "split": "train",
+   "n_res": 140
+  },
+  {
+   "domain": "1ycgA02",
+   "cath_superfamily": "3.40.50.360",
+   "cath_topology": "3.40.50",
+   "split": "test",
+   "n_res": 143
+  },
+  {
+   "domain": "4griA04",
+   "cath_superfamily": "1.10.8.70",
+   "cath_topology": "1.10.8",
+   "split": "test",
+   "n_res": 53
+  },
+  {
+   "domain": "3vb0A01",
+   "cath_superfamily": "3.10.180.10",
+   "cath_topology": "3.10.180",
+   "split": "train",
+   "n_res": 129
+  },
+  {
+   "domain": "4wj0A01",
+   "cath_superfamily": "3.100.10.20",
+   "cath_topology": "3.100.10",
+   "split": "test",
+   "n_res": 80
+  },
+  {
+   "domain": "4nmxA01",
+   "cath_superfamily": "3.30.70.80",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 88
+  },
+  {
+   "domain": "4dnsB01",
+   "cath_superfamily": "3.30.43.10",
+   "cath_topology": "3.30.43",
+   "split": "train",
+   "n_res": 99
+  },
+  {
+   "domain": "1v54B01",
+   "cath_superfamily": "1.10.287.90",
+   "cath_topology": "1.10.287",
+   "split": "test",
+   "n_res": 90
+  },
+  {
+   "domain": "2dyoA02",
+   "cath_superfamily": "1.10.246.190",
+   "cath_topology": "1.10.246",
+   "split": "train",
+   "n_res": 60
+  },
+  {
+   "domain": "1yfbA00",
+   "cath_superfamily": "2.10.260.10",
+   "cath_topology": "2.10.260",
+   "split": "train",
+   "n_res": 52
+  },
+  {
+   "domain": "3h7hB00",
+   "cath_superfamily": "3.30.70.940",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 95
+  },
+  {
+   "domain": "3wbjA03",
+   "cath_superfamily": "3.40.50.10050",
+   "cath_topology": "3.40.50",
+   "split": "train",
+   "n_res": 109
+  },
+  {
+   "domain": "1ffsB00",
+   "cath_superfamily": "3.30.70.400",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 68
+  },
+  {
+   "domain": "1bhuA00",
+   "cath_superfamily": "2.60.20.30",
+   "cath_topology": "2.60.20",
+   "split": "train",
+   "n_res": 102
+  },
+  {
+   "domain": "4xjwA03",
+   "cath_superfamily": "2.40.220.10",
+   "cath_topology": "2.40.220",
+   "split": "val",
+   "n_res": 98
+  },
+  {
+   "domain": "2k3dA00",
+   "cath_superfamily": "3.10.450.130",
+   "cath_topology": "3.10.450",
+   "split": "train",
+   "n_res": 87
+  },
+  {
+   "domain": "3fxdB00",
+   "cath_superfamily": "1.20.58.90",
+   "cath_topology": "1.20.58",
+   "split": "val",
+   "n_res": 58
+  },
+  {
+   "domain": "4bgdA06",
+   "cath_superfamily": "2.60.40.150",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 113
+  },
+  {
+   "domain": "1wteA02",
+   "cath_superfamily": "3.40.1560.10",
+   "cath_topology": "3.40.1560",
+   "split": "train",
+   "n_res": 124
+  },
+  {
+   "domain": "3gwlA00",
+   "cath_superfamily": "1.20.120.310",
+   "cath_topology": "1.20.120",
+   "split": "val",
+   "n_res": 106
+  },
+  {
+   "domain": "2p62A02",
+   "cath_superfamily": "1.10.3490.10",
+   "cath_topology": "1.10.3490",
+   "split": "test",
+   "n_res": 93
+  },
+  {
+   "domain": "2ivxB01",
+   "cath_superfamily": "1.10.472.10",
+   "cath_topology": "1.10.472",
+   "split": "train",
+   "n_res": 140
+  },
+  {
+   "domain": "1a9xB01",
+   "cath_superfamily": "3.50.30.20",
+   "cath_topology": "3.50.30",
+   "split": "train",
+   "n_res": 150
+  },
+  {
+   "domain": "2qc7A02",
+   "cath_superfamily": "1.20.1150.12",
+   "cath_topology": "1.20.1150",
+   "split": "train",
+   "n_res": 103
+  },
+  {
+   "domain": "4igbB02",
+   "cath_superfamily": "2.60.40.740",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 143
+  },
+  {
+   "domain": "3dvhA00",
+   "cath_superfamily": "3.30.740.10",
+   "cath_topology": "3.30.740",
+   "split": "train",
+   "n_res": 85
+  },
+  {
+   "domain": "3veaA02",
+   "cath_superfamily": "1.10.1220.10",
+   "cath_topology": "1.10.1220",
+   "split": "train",
+   "n_res": 52
+  },
+  {
+   "domain": "2yilA02",
+   "cath_superfamily": "3.30.30.180",
+   "cath_topology": "3.30.30",
+   "split": "train",
+   "n_res": 51
+  },
+  {
+   "domain": "1t1jA00",
+   "cath_superfamily": "3.40.50.10400",
+   "cath_topology": "3.40.50",
+   "split": "train",
+   "n_res": 119
+  },
+  {
+   "domain": "2mz0A00",
+   "cath_superfamily": "3.30.30.10",
+   "cath_topology": "3.30.30",
+   "split": "train",
+   "n_res": 55
+  },
+  {
+   "domain": "1oz9A00",
+   "cath_superfamily": "3.40.390.30",
+   "cath_topology": "3.40.390",
+   "split": "train",
+   "n_res": 141
+  },
+  {
+   "domain": "1s68A02",
+   "cath_superfamily": "3.30.470.30",
+   "cath_topology": "3.30.470",
+   "split": "train",
+   "n_res": 113
+  },
+  {
+   "domain": "2o62A01",
+   "cath_superfamily": "2.40.128.20",
+   "cath_topology": "2.40.128",
+   "split": "val",
+   "n_res": 131
+  },
+  {
+   "domain": "2in3A02",
+   "cath_superfamily": "1.10.472.60",
+   "cath_topology": "1.10.472",
+   "split": "train",
+   "n_res": 123
+  },
+  {
+   "domain": "3nw0A03",
+   "cath_superfamily": "3.30.40.10",
+   "cath_topology": "3.30.40",
+   "split": "val",
+   "n_res": 58
+  },
+  {
+   "domain": "3t0fA03",
+   "cath_superfamily": "3.40.1010.20",
+   "cath_topology": "3.40.1010",
+   "split": "train",
+   "n_res": 100
+  },
+  {
+   "domain": "3qjoA02",
+   "cath_superfamily": "2.60.310.10",
+   "cath_topology": "2.60.310",
+   "split": "train",
+   "n_res": 112
+  },
+  {
+   "domain": "5fmtB01",
+   "cath_superfamily": "1.10.418.50",
+   "cath_topology": "1.10.418",
+   "split": "train",
+   "n_res": 130
+  },
+  {
+   "domain": "1etb200",
+   "cath_superfamily": "2.60.40.180",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 117
+  },
+  {
+   "domain": "2jr1A01",
+   "cath_superfamily": "3.30.160.510",
+   "cath_topology": "3.30.160",
+   "split": "train",
+   "n_res": 64
+  },
+  {
+   "domain": "4ph8A00",
+   "cath_superfamily": "2.60.40.2910",
+   "cath_topology": "2.60.40",
+   "split": "val",
+   "n_res": 150
+  },
+  {
+   "domain": "4hr3A01",
+   "cath_superfamily": "1.10.540.10",
+   "cath_topology": "1.10.540",
+   "split": "train",
+   "n_res": 137
+  },
+  {
+   "domain": "2abyA00",
+   "cath_superfamily": "3.30.70.1980",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 122
+  },
+  {
+   "domain": "2incC00",
+   "cath_superfamily": "3.10.20.270",
+   "cath_topology": "3.10.20",
+   "split": "train",
+   "n_res": 83
+  },
+  {
+   "domain": "1jb2A00",
+   "cath_superfamily": "3.10.450.50",
+   "cath_topology": "3.10.450",
+   "split": "val",
+   "n_res": 123
+  },
+  {
+   "domain": "2lhrA00",
+   "cath_superfamily": "1.20.58.1270",
+   "cath_topology": "1.20.58",
+   "split": "train",
+   "n_res": 78
+  },
+  {
+   "domain": "4dglB01",
+   "cath_superfamily": "1.10.1820.10",
+   "cath_topology": "1.10.1820",
+   "split": "train",
+   "n_res": 96
+  },
+  {
+   "domain": "2f2hA04",
+   "cath_superfamily": "2.60.40.1180",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 109
+  },
+  {
+   "domain": "1ej5A00",
+   "cath_superfamily": "3.90.810.10",
+   "cath_topology": "3.90.810",
+   "split": "train",
+   "n_res": 107
+  },
+  {
+   "domain": "2d7lA01",
+   "cath_superfamily": "1.10.30.10",
+   "cath_topology": "1.10.30",
+   "split": "test",
+   "n_res": 53
+  },
+  {
+   "domain": "4oj5A01",
+   "cath_superfamily": "1.10.150.800",
+   "cath_topology": "1.10.150",
+   "split": "val",
+   "n_res": 84
+  },
+  {
+   "domain": "2ib0A01",
+   "cath_superfamily": "1.20.1260.10",
+   "cath_topology": "1.20.1260",
+   "split": "train",
+   "n_res": 135
+  },
+  {
+   "domain": "3it4B01",
+   "cath_superfamily": "3.30.2330.10",
+   "cath_topology": "3.30.2330",
+   "split": "train",
+   "n_res": 79
+  },
+  {
+   "domain": "4i92A01",
+   "cath_superfamily": "3.30.200.20",
+   "cath_topology": "3.30.200",
+   "split": "train",
+   "n_res": 96
+  },
+  {
+   "domain": "1vw4T01",
+   "cath_superfamily": "1.20.1280.190",
+   "cath_topology": "1.20.1280",
+   "split": "train",
+   "n_res": 112
+  },
+  {
+   "domain": "3nwsA02",
+   "cath_superfamily": "1.10.10.2380",
+   "cath_topology": "1.10.10",
+   "split": "train",
+   "n_res": 54
+  },
+  {
+   "domain": "3rioA02",
+   "cath_superfamily": "1.10.1790.10",
+   "cath_topology": "1.10.1790",
+   "split": "test",
+   "n_res": 100
+  },
+  {
+   "domain": "4l8jA04",
+   "cath_superfamily": "1.10.287.470",
+   "cath_topology": "1.10.287",
+   "split": "val",
+   "n_res": 59
+  },
+  {
+   "domain": "1ux6A01",
+   "cath_superfamily": "4.10.1080.10",
+   "cath_topology": "4.10.1080",
+   "split": "val",
+   "n_res": 127
+  },
+  {
+   "domain": "1f08B00",
+   "cath_superfamily": "3.40.1310.10",
+   "cath_topology": "3.40.1310",
+   "split": "test",
+   "n_res": 145
+  },
+  {
+   "domain": "3vrdA01",
+   "cath_superfamily": "1.10.760.10",
+   "cath_topology": "1.10.760",
+   "split": "train",
+   "n_res": 78
+  },
+  {
+   "domain": "1adnA00",
+   "cath_superfamily": "3.40.10.10",
+   "cath_topology": "3.40.10",
+   "split": "test",
+   "n_res": 92
+  },
+  {
+   "domain": "1dofA03",
+   "cath_superfamily": "1.10.40.30",
+   "cath_topology": "1.10.40",
+   "split": "test",
+   "n_res": 56
+  },
+  {
+   "domain": "2wu5D00",
+   "cath_superfamily": "1.20.1300.10",
+   "cath_topology": "1.20.1300",
+   "split": "train",
+   "n_res": 105
+  },
+  {
+   "domain": "2kkxA00",
+   "cath_superfamily": "3.30.40.80",
+   "cath_topology": "3.30.40",
+   "split": "val",
+   "n_res": 102
+  },
+  {
+   "domain": "4g1vA03",
+   "cath_superfamily": "3.40.50.80",
+   "cath_topology": "3.40.50",
+   "split": "test",
+   "n_res": 136
+  },
+  {
+   "domain": "2g30A01",
+   "cath_superfamily": "2.60.40.1150",
+   "cath_topology": "2.60.40",
+   "split": "train",
+   "n_res": 117
+  },
+  {
+   "domain": "5loqA02",
+   "cath_superfamily": "3.30.70.1100",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 111
+  },
+  {
+   "domain": "3i9v104",
+   "cath_superfamily": "1.20.1440.230",
+   "cath_topology": "1.20.1440",
+   "split": "test",
+   "n_res": 103
+  },
+  {
+   "domain": "2lclA00",
+   "cath_superfamily": "2.30.30.30",
+   "cath_topology": "2.30.30",
+   "split": "train",
+   "n_res": 66
+  },
+  {
+   "domain": "1yqeA02",
+   "cath_superfamily": "3.40.50.10700",
+   "cath_topology": "3.40.50",
+   "split": "train",
+   "n_res": 96
+  },
+  {
+   "domain": "4a18L02",
+   "cath_superfamily": "3.40.1800.40",
+   "cath_topology": "3.40.1800",
+   "split": "train",
+   "n_res": 71
+  },
+  {
+   "domain": "2c5zA00",
+   "cath_superfamily": "1.10.1740.100",
+   "cath_topology": "1.10.1740",
+   "split": "train",
+   "n_res": 93
+  },
+  {
+   "domain": "2y5pA00",
+   "cath_superfamily": "3.10.20.660",
+   "cath_topology": "3.10.20",
+   "split": "train",
+   "n_res": 72
+  },
+  {
+   "domain": "1gxlA02",
+   "cath_superfamily": "3.30.70.1620",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 86
+  },
+  {
+   "domain": "1kblA03",
+   "cath_superfamily": "3.50.30.10",
+   "cath_topology": "3.50.30",
+   "split": "train",
+   "n_res": 125
+  },
+  {
+   "domain": "4ncbA02",
+   "cath_superfamily": "3.30.70.2620",
+   "cath_topology": "3.30.70",
+   "split": "train",
+   "n_res": 76
+  }
+ ],
+ "failed": [
+  "2jekA00",
+  "1khmA00",
+  "2lioA00",
+  "2e3tB05",
+  "4ii1A02",
+  "3r4rA02"
+ ],
+ "rejected": [
+  {
+   "domain": "3h33A00",
+   "numResidues": 72,
+   "seq_len": 71,
+   "rmsf_len": 72
+  }
+ ],
+ "unknown_resnames": {}
+}

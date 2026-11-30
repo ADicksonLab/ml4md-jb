@@ -1,0 +1,47 @@
+REMARK   1 CREATED WITH OPENMM 8.5.2, 2026-11-25
+HETATM    1  CL  ALA A   1       2.000   2.090   0.000  1.00  0.00           C  
+HETATM    2  HL1 ALA A   1       1.546   2.252   1.000  1.00  0.00           H  
+HETATM    3  HL2 ALA A   1       1.404   2.605  -0.781  1.00  0.00           H  
+HETATM    4  HL3 ALA A   1       2.041   1.001  -0.217  1.00  0.00           H  
+HETATM    5  CLP ALA A   1       3.427   2.641   0.000  1.00  0.00           C  
+HETATM    6  OL  ALA A   1       4.391   1.877   0.000  1.00  0.00           O  
+HETATM    7  NL  ALA A   1       3.555   3.970   0.000  1.00  0.00           N  
+HETATM    8  HL  ALA A   1       2.767   4.577  -0.016  1.00  0.00           H  
+HETATM    9  CA  ALA A   1       4.853   4.614   0.000  1.00  0.00           C  
+HETATM   10  HA  ALA A   1       5.380   4.329   0.902  1.00  0.00           H  
+HETATM   11  CB  ALA A   1       5.661   4.221  -1.232  1.00  0.00           C  
+HETATM   12  HB1 ALA A   1       5.904   3.138  -1.228  1.00  0.00           H  
+HETATM   13  HB2 ALA A   1       5.081   4.425  -2.161  1.00  0.00           H  
+HETATM   14  HB3 ALA A   1       6.637   4.750  -1.302  1.00  0.00           H  
+HETATM   15  CRP ALA A   1       4.713   6.129   0.000  1.00  0.00           C  
+HETATM   16  OR  ALA A   1       3.601   6.653   0.000  1.00  0.00           O  
+HETATM   17  NR  ALA A   1       5.846   6.835   0.000  1.00  0.00           N  
+HETATM   18  HR  ALA A   1       6.724   6.369   0.028  1.00  0.00           H  
+HETATM   19  CR  ALA A   1       5.846   8.284   0.000  1.00  0.00           C  
+HETATM   20  HR1 ALA A   1       5.449   8.673   0.966  1.00  0.00           H  
+HETATM   21  HR2 ALA A   1       5.209   8.683  -0.823  1.00  0.00           H  
+HETATM   22  HR3 ALA A   1       6.878   8.672  -0.143  1.00  0.00           H  
+TER      23      ALA A   1
+CONECT    1    2    3    4    5
+CONECT    2    1
+CONECT    3    1
+CONECT    4    1
+CONECT    5    1    6    7
+CONECT    6    5
+CONECT    7    8    5    9
+CONECT    8    7
+CONECT    9   10   15   11    7
+CONECT   10    9
+CONECT   11   12   13   14    9
+CONECT   12   11
+CONECT   13   11
+CONECT   14   11
+CONECT   15    9   16   17
+CONECT   16   15
+CONECT   17   18   15   19
+CONECT   18   17
+CONECT   19   20   21   22   17
+CONECT   20   19
+CONECT   21   19
+CONECT   22   19
+END

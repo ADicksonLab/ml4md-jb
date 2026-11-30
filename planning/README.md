@@ -9,6 +9,7 @@ Handoff documents for updating BMB 961 (ML4MD). Each weekly file is written for 
 - figure conventions (no plot titles; sentence-case axis labels with units);
 - the cross-cutting rule of grading what AI tools cannot supply;
 - ICER as the only computing platform, and the simulation campaign (≤4 h segments);
+- molecular visualization: VMD-based notebooks (`import vmd` in the course kernel) are preferred over other tools; NGLView only in Week 1;
 - comparisons of generated ensembles (aSAM/aSAMt, BioEmu2) with MD;
 - environment and repository conventions.
 

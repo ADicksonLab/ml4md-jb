@@ -2,7 +2,7 @@
 # Solved and smoke-tested Nov 2026. Re-solve and re-test in December; see ENVIRONMENT.md.
 [workspace]
 name = "ml4md"
-channels = ["conda-forge"]
+channels = ["conda-forge", "./channel"]   # ./channel holds vmd2-python (built by vmd2-python/build.sh; not in git)
 platforms = ["linux-64"]
 
 # Lowest CUDA driver level the packages may assume. All GPU builds below are CUDA 12.x,
@@ -38,6 +38,7 @@ mdanalysis = "*"
 nglview = "*"
 py3dmol = "*"
 deeptime = "*"                    # replaces PyEMMA (unmaintained); includes VAMPnets
+vmd2-python = { version = "*", channel = "./channel" }   # `import vmd`: headless VMD 2 (EGL), STRIDE, Tachyon
 
 # ML (weeks 4, 5, 7)
 pytorch = { version = ">=2.11,<2.14", build = "cuda*" }   # BioEmu2: torch>=2.11,<2.14

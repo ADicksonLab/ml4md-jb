@@ -33,50 +33,83 @@ parts:
   - caption: Week 02
     numbered: False
     chapters:
-    - file: Week-02/W2_Lecture_MLBasics.ipynb
-    - file: Week-02/W2_Lab_MLBasics.ipynb
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/apple.vacuum.dat
-      title: apple.vacuum.dat
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/apple.vacuum.highres.dat
-      title: apple.vacuum.highres.dat
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/apple.leaf.air.highres.dat
-      title: apple.leaf.air.highres.dat
+    # 2027 Week 2 (how molecular simulation works). The lab solutions, the audit key and
+    # Week-02/instructor/ are deliberately not listed. The 2022 ML-basics material that was
+    # here is on main in Week-02/ (it moves to 2027 Week 4).
+    - file: Week-02/W2_Lecture_MD_Fundamentals.ipynb
+    - file: Week-02/W2_Lab_MD_Fundamentals.ipynb
+    - file: Week-02/W2_AI_Audit.ipynb
+    - file: Week-02/W2_Rubric.md
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/w2_lab_tools.py
+      title: w2_lab_tools.py
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/data/ala2_params.json
+      title: ala2_params.json
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/data/ala2_reference.npz
+      title: ala2_reference.npz
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-02/data/thermostat_samples.npz
+      title: thermostat_samples.npz
 
   - caption: Week 03
     numbered: False
     chapters:
-    - file: Week-03/W3_Lecture_NNArchitectures.ipynb
-    - file: Week-03/W3_Lab_ConvNetworks.ipynb
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/aq15_pdbs.tgz
-      title: aq15_pdbs.tgz
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/aq15.rgyr.dat
-      title: aq15.rgyr.dat
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/aq15.pb.dat
-      title: aq15.pb.dat
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/aq15.gb.dat
-      title: aq15.gb.dat
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/aq15.sasa.dat
-      title: aq15.sasa.dat
+    # 2027 Week 3: many particles. Solutions/keys (*-SOLUTIONS.ipynb, *-KEY.ipynb, celllist_reference.py) are NOT listed here.
+    # Download links use raw/main like the other weeks; they resolve once spring2027 is merged into main.
+    - file: Week-03/W3_Lecture_ManyParticles.ipynb
+    - file: Week-03/W3_Lab_Argon_PhaseMap.ipynb
+    - file: Week-03/W3_AI_Audit.ipynb
+    - file: Week-03/W3_Takehome_CellList.ipynb
+    - file: Week-03/W3_Rubric.md
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/argon_md.py
+      title: argon_md.py
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/run_argon_cell.py
+      title: run_argon_cell.py
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/argon_array.sbatch
+      title: argon_array.sbatch
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/grid_cells.csv
+      title: grid_cells.csv
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/phase_map_results_template.csv
+      title: phase_map_results_template.csv
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/assemble_phase_map.py
+      title: assemble_phase_map.py
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/course_style.py
+      title: course_style.py
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-03/celllist_benchmark.py
+      title: celllist_benchmark.py
 
   - caption: Week 04
     numbered: False
     chapters:
-    - file: Week-04/W4_Lecture_GenerativeModels.ipynb
-    - file: Week-04/W4_Lab_GenerateMolecularConformations.ipynb
+    - file: Week-04/W4_Lecture_MLBasics.ipynb
+    - file: Week-04/W4_Lab_LearnedPotentials.ipynb
+    - file: Week-04/W4_AI_Audit.ipynb
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-04/lj_pair_training.npz
+      title: lj_pair_training.npz
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-04/lj_pair_test.npz
+      title: lj_pair_test.npz
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-04/mystery_pair_training.npz
+      title: mystery_pair_training.npz
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-04/lj_fluid_frames.npz
+      title: lj_fluid_frames.npz
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-04/apple.vacuum.highres.dat
+      title: apple.vacuum.highres.dat
+    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-04/apple.leaf.air.highres.dat
+      title: apple.leaf.air.highres.dat
 
   - caption: Week 05
     numbered: False
     chapters:
-    - file: Week-05/W5_Lecture-ProteinStructurePrediction.ipynb
-    - file: Week-05/W5_Lab_StructurePrediction.ipynb
-    - url: https://github.com/ADicksonLab/ml4md-jb/raw/main/Week-05/work7efy.zip
-      title: work7efy.zip
+    # 2027 Week 5 (architectures: GNNs, equivariance, attention). Solutions and the audit key
+    # are deliberately not listed. The 2022 structure-prediction material that was here is on
+    # main in Week-05/ (it moves to 2027 Week 9).
+    - file: Week-05/W5_Lecture_Architectures.ipynb
+    - file: Week-05/W5_Lab_Architectures.ipynb
+    - file: Week-05/W5_AI_Audit.ipynb
 
   - caption: Week 06
     numbered: False
     chapters:
-    - file: Week-06/W6_Lecture_MD-Concepts1.ipynb
-    - file: Week-06/W6_Lab_Single-Particle-Langevin-Dynamics.ipynb
+    # 2027 Week 6 (biomolecular MD with OpenMM 8, campaign launch) entries are added when the materials are finished.
+    # The 2022 single-particle Langevin material that was here is on main in Week-06/ (source for 2027 Week 2).
 
   - caption: Week 07
     numbered: False
@@ -110,14 +143,16 @@ parts:
   - caption: Week 09
     numbered: False
     chapters:
-    - file: Week-09/W9_Lecture-MarkovStateModels.ipynb
-    - file: Week-09/W9_Lab-SimulationAnalysis.ipynb
+    # 2027 Week 9 (structure prediction: AF2 → AF3 and co-folding) entries are added when the materials are finished.
+    # The 2022 MSM material that was here is on main in Week-09/ (source for 2027 Week 8).
 
   - caption: Week 10
     numbered: False
     chapters:
     - file: Week-10/W10_Lecture_FFConcepts.ipynb
     - file: Week-10/W10_Lab-MLFF_ANI.ipynb
+    - file: Week-10/W4_Lecture_GenerativeModels.ipynb
+    - file: Week-10/W4_Lab_GenerateMolecularConformations.ipynb
 
   - caption: Week 11
     numbered: False

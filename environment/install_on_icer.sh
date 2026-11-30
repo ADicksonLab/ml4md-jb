@@ -26,6 +26,9 @@ if ! command -v pixi >/dev/null; then
 fi
 pixi --version
 cp "$HERE/pixi.toml" "$HERE/pixi.lock" "$HERE/check_environment.py" "$SPACE/env/"
+# vmd2-python comes from the local channel beside pixi.toml (not in git; see vmd2-python/README.md)
+[ -d "$HERE/channel" ] && rsync -a "$HERE/channel/" "$SPACE/env/channel/"
+[ -f "$SPACE/env/channel/linux-64/repodata.json" ] || { echo "No $SPACE/env/channel: build it with vmd2-python/build_channel.sh"; exit 1; }
 cd "$SPACE/env"
 pixi install --frozen                              # exact versions from pixi.lock; ~13 GB
 PY="$SPACE/env/.pixi/envs/default/bin/python"

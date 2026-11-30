@@ -41,3 +41,12 @@ sphinx:
   
 launch_buttons:
   colab_url: "https://colab.research.google.com"  # this would be nice, but it can't be used since the repo isn't public
+
+# Never build instructor material into the student-facing book.
+exclude_patterns:
+  - "**/*-SOLUTIONS.ipynb"
+  - "**/*-KEY.ipynb"
+  - "**/reference_runs/**"
+  - "planning/**"
+  - "environment/**"
+  - "**/.pixi/**"

@@ -1,0 +1,66 @@
+# vmd2-python: VMD 2 as an importable Python module (`import vmd`) for Jupyter,
+# built from the vmd2prototype tree (debian branch + Jupyter-module patches).
+context:
+  version: "2.1.0b3"
+  stride_commit: 867a5eb0f2479cb16615512a53ee472c54649505
+
+package:
+  name: vmd2-python
+  version: ${{ version }}
+
+source:
+  - path: ${{ env.get("VMD2_STAGED_SRC") }}   # vmd/ and plugins/ staged by build_channel.sh
+    use_gitignore: false
+  - url: https://github.com/MDAnalysis/stride/archive/${{ stride_commit }}.tar.gz
+    sha256: 21b186cd7fcde16b7e3944e42bc9db5fd930ff8570a3e167d93eda0d887d2086
+    target_directory: stride
+
+build:
+  number: 1
+  script: build.sh
+
+requirements:
+  build:
+    - ${{ compiler('c') }}
+    - ${{ compiler('cxx') }}
+    - ${{ stdlib('c') }}             # glibc floor from variants.yaml (the env's 2.28)
+    - make
+    - perl
+  host:
+    # pinned to what the BMB 961 environment already has, so adding this
+    # package moves nothing else in pixi.lock
+    - python 3.12.*
+    - numpy 2.4.*
+    - tk ==8.6.13
+    - libnetcdf ==4.10.1
+    - libpng
+    - zlib
+    - libegl-devel
+    - libgl-devel
+    - libopengl-devel
+    - xorg-libx11
+  run:
+    - python
+    - tachyon
+
+tests:
+  - script:
+      - test -x $PREFIX/lib/vmd/stride_LINUXAMD64
+      - test -f $PREFIX/lib/vmd/scripts/vmd/vmdinit.tcl
+      - VMDDISPLAYDEVICE=text python -c "import vmd; print(vmd.evaltcl('vmdinfo version'))"
+    requirements:
+      run:
+        - python
+
+about:
+  homepage: https://www.ks.uiuc.edu/Research/vmd/
+  summary: VMD 2 as an importable Python module, with STRIDE, for Jupyter notebooks
+  license: LicenseRef-VMD AND LicenseRef-STRIDE
+  license_file:
+    - vmd/LICENSE
+    - stride/LICENSE
+  description: |
+    Headless VMD (SHARED build) with EGL off-screen rendering. A .pth file sets
+    VMDDIR, STRIDE_BIN, TACHYON_BIN and VMDDISPLAYDEVICE=OPENGLPBUFFER (only if
+    unset), so `import vmd` works from any kernel of the environment without
+    activation. VMD and STRIDE are academic/non-commercial licences.
