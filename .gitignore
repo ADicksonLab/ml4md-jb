@@ -137,5 +137,3 @@ _build/
 # pixi environments (built from environment/pixi.lock)
 .pixi/
 
-# Week 3 instructor reference simulations (814 MB); kept on ICER at /mnt/research/BMB_961_SS27_001/week03/reference_runs
-Week-03/reference_runs/

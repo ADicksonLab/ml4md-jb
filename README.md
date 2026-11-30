@@ -17,6 +17,14 @@ Clone this git repository to your computer:\
 `git clone git@github.com:ADicksonLab/ml4md-jb.git`\
 this will create a directory called `ml4md-jb` with all of the source files.
 
+### Instructor reference data (Git LFS)
+
+Large instructor-only simulation outputs (the `Week-NN/reference_runs/` folders, about 1 GB in total) are stored with [Git LFS](https://git-lfs.com). A normal clone skips them (see `.lfsconfig`) and leaves small pointer files in their place. To download them, install Git LFS and run:\
+`git lfs install`\
+`git lfs pull --include="**/reference_runs/**"`
+
+To add new reference data, put it in a `Week-NN/reference_runs/` folder; `.gitattributes` sends it to LFS automatically.
+
 To be able to build and publish the html yourself then you I recommend creating a conda environment:\
 `conda create -n jupyterbook`\
 `conda activate jupyterbook`

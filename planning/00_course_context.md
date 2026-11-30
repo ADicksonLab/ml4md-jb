@@ -240,4 +240,4 @@ Implementation:
 - Follow the figure conventions above (no titles; sentence-case axis labels with units).
 - Use the units already set up in the 2022 labs (reduced LJ units with `pint` in the argon lab; OpenMM units in biomolecular labs) and state them in every notebook.
 - Solutions and keys (`*-SOLUTIONS.ipynb`, `*-KEY.ipynb`, `instructor/`) are committed to the repo, as in 2022, but are never listed in `_toc.yml`, so they stay out of the student-facing book. The repo itself is browsable, so this hides solutions from casual readers rather than securing them.
-- Large instructor-only outputs (e.g. `Week-03/reference_runs/`) live on ICER under `/mnt/research/BMB_961_SS27_001/` and are gitignored, not committed.
+- Large instructor-only outputs go in a `Week-NN/reference_runs/` folder. They are stored with Git LFS (`.gitattributes`) and skipped by default clones (`lfs.fetchexclude` in `.lfsconfig`), so students do not use up the LFS download quota. For the class, a copy also sits on ICER under `/mnt/research/BMB_961_SS27_001/`.
