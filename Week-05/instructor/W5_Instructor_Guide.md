@@ -65,12 +65,32 @@ view; guarded, falls back to matplotlib). The ESM-2 embeddings are precomputed; 
 `transformers`.
 
 ## Verify on ICER before Feb 16 (not possible from the build machine)
-1. CPU wall time of the in-class runs in an OnDemand CPU session (Part 3: 9 short runs, the full-graph
-   fix, and a 10-epoch heavy-atom run). Lower `EPOCHS` in the notebook if needed. The build host's
-   CPUs were saturated, so local CPU timings are meaningless.
+1. **CPU timing measured on ICER on Dec 2, 2026.** Jobs 22216249 and 22216250 ran on AMD EPYC 7H12 `amr` nodes
+   (the OnDemand node type), CPU only, through `jupyter nbconvert --execute`. All four notebooks ran with no
+   errors, and the VMD view rendered off-screen with software rendering.
+
+   | Notebook / cell | 2 cores, 8 GB | 4 cores, 16 GB |
+   |---|---|---|
+   | Lecture (whole notebook) | 38 s | 42 s |
+   | AI audit, student version (one 30-epoch GNN training) | 208 s | 282 s |
+   | AI audit key (five retrainings) | 975 s | 1299 s |
+   | Lab solutions (whole notebook) | 2815 s | 2444 s |
+   | — xyz-MLP, distance-matrix MLP and 10 Å GNN on 3 targets (cell 47) | 566 s | 480 s |
+   | — full-graph GNN on Rg (cell 53) | 422 s | 322 s |
+   | — heavy-atom GNN, **10 epochs** on CPU (cell 63) | 1778 s | 1589 s |
+
+   - An MLP run takes about 3 s. A Cα GNN epoch takes about 5 s with a 10 Å cutoff and about 11 s with the
+     full graph. A heavy-atom GNN epoch takes about 160 s.
+   - 4 cores are hardly faster than 2, and the audit was slower on 4. 2 cores are enough on the OnDemand form.
+   - **The in-class heavy-atom cell is too slow.** It takes 26–30 min and reaches only 8.38 kcal/mol
+     (validation), worse than the distance-matrix MLP. Its CPU fallback needs to change.
+   - Without the heavy-atom cell, one complete pass of the lab's compute takes about 15–17 min.
 2. `W5_train_seeds.sbatch` on a class-eligible GPU: queue wait, and whether 5 seeds fit in 3 h (45 min
    locally, including the leaderboard run).
-3. The VMD molecule-view cell in the lab (`import vmd`; snapshot render). Untested locally.
+3. The VMD molecule-view cell in the lab (`import vmd`; snapshot render). **Rendered on ICER on Dec 2, 2026**
+   in the item-1 jobs (off-screen, software rendering on `amr` nodes), with `vmd2-python` 2.1.0b3. The
+   environment moved to 2.0.1rc4 on Dec 20; its smoke test passes on ICER, but this cell has not been
+   rerun with it.
 4. `jupyter nbconvert --execute` for every notebook. The sandbox could not start Jupyter kernels (no
    sockets), so the notebooks were executed in-process by the build scripts.
 5. The RISE deck in `jupyterlab_rise` on the MPS 1030 projector (two-panel figures, the wide EGNN table).
