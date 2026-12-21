@@ -48,7 +48,7 @@ Tests that passed (`check_environment.py --gpu`, 32/32; plus ad-hoc runs):
 
 ## ICER results (2026-11-11, run as the instructor account)
 
-- **Installed** at `/mnt/research/BMB_961_SS27_001/env/.pixi/envs/default` (pixi binary in `tools/pixi`, shared BioEmu2 weights in `cache/hf`; set `HF_HOME=/mnt/research/BMB_961_SS27_001/cache/hf`). Install job: 9.5 min on a compute node, ~16 GB and ~107k files on GPFS. All files group-owned (`BMB_961_SS27_001`), group read/write.
+- **Installed** at `/mnt/research/BMB_961_SS27_001/env/.pixi/envs/default` (pixi binary in `tools/pixi`, shared BioEmu2 weights in `cache/hf`; set `HF_HOME=/mnt/research/BMB_961_SS27_001/cache/hf`). Install job: 9.5 min on a compute node, ~16 GB and ~107k files on GPFS. All files group-owned (`BMB_961_SS27_001`). Group write was removed on 2026-12-20 (`chmod -R g-w env`), because the group includes the students; only the owner can change the environment. `install_on_icer.sh` uses `umask 002`, so rerun `chmod -R g-w` after a reinstall.
 - `check_environment.py` passes on a CPU node; with `--gpu` on a V100S (driver 580.178.04, sm_70) and an A100 (driver 610.57.04, sm_80).
 - V100S: OpenMM CUDA 1275 ns/day on a 6,282-atom water box (4 fs, HMR, mixed); checkpoint save/load OK; openmm-ml ANI2x and MACE-OFF23-small evaluate on GPU. (The ~140 ns/day local figure above came from a contended sandbox GPU; ignore it.)
 - **BioEmu2 end-to-end on V100S:** `bioemu2 sample-equilibrium --pdb-id 1AKE` produced 8 conformations in 85 s; 8/8 passed its physicality checks.
