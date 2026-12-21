@@ -1,7 +1,10 @@
 # vmd2-python: VMD 2 as an importable Python module (`import vmd`) for Jupyter,
-# built from the vmd2prototype tree (debian branch + Jupyter-module patches).
+# built from the vmd2prototype tree (debian-2.0.1-rc4 branch: VMD and plugins
+# 2.0.1-rc4 with the Debian and Jupyter-module patches).
+# Conda orders 2.0.1rc4 below the earlier 2.1.0b3 build (from the prototype
+# tree), so pixi.toml pins the version.
 context:
-  version: "2.1.0b3"
+  version: "2.0.1rc4"
   stride_commit: 867a5eb0f2479cb16615512a53ee472c54649505
 
 package:
@@ -16,7 +19,7 @@ source:
     target_directory: stride
 
 build:
-  number: 1
+  number: 0
   script: build.sh
 
 requirements:
