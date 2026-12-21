@@ -71,6 +71,11 @@ Tests that passed (`check_environment.py --gpu`, 32/32; plus ad-hoc runs):
   - `nvf-009` (V100S node, CPU-only job): NVIDIA EGL; works.
   - VMD and mdtraj read the same 1107 frames; STRIDE assignments identical on all nodes.
 - Backups on ICER: `env/pixi.{toml,lock}.bak-20261124-2336` (before), `.bak-20261124-2355` (after the first, broken build), `env/channel.bak-20261124-2355`.
+- **Update 2026-12-20: `vmd2-python 2.0.1rc4` (build `ha35fb5c_0`)**, built from VMD and plugins 2.0.1-rc4 (vmd2prototype branch `debian-2.0.1-rc4`, 3d715e9d1: upstream rc3→rc4 applied over the 2.0.1~rc3 Debian tree, Jupyter-module patches unchanged). Brings the rc4 molfile fixes (truncated TRR no longer crashes, tpr residue numbers, pdbx refused entries and water numbering, mol2 last line, dtr writer, POSCAR cells).
+  - `pixi.toml` pins `vmd2-python ==2.0.1rc4`: conda orders it below 2.1.0b3, which `"*"` kept selecting. The ICER channel holds both builds.
+  - Re-locked on `dev-amd20` with `pixi update vmd2-python` (`CONDA_OVERRIDE_CUDA=12`, as in `install_on_icer.sh`), then `pixi install --frozen`. Lock change: `vmd2-python` 2.1.0b3 → 2.0.1rc4 and its GL dependencies (libglvnd, libegl, libgl, libglx, libopengl and their `-devel` packages) 1.7.0 → 1.7.1; nothing else.
+  - `vmd2-python/smoke_test.py` (one cell through a Jupyter kernel: import, version label, alanin load, STRIDE, EGL snapshot) passes on `dev-amd20` with the environment's python, no activation (Mesa llvmpipe; 786 kB snapshot).
+  - Backups on ICER: `env/pixi.{toml,lock}.bak-20261220`, `env/channel.bak-20261220`.
 
 ## Remaining risks (partly superseded by the ICER results above)
 
