@@ -91,8 +91,10 @@ view; guarded, falls back to matplotlib). The ESM-2 embeddings are precomputed; 
    in the item-1 jobs (off-screen, software rendering on `amr` nodes), with `vmd2-python` 2.1.0b3. The
    environment moved to 2.0.1rc4 on Dec 20; its smoke test passes on ICER, but this cell has not been
    rerun with it.
-4. `jupyter nbconvert --execute` for every notebook. The sandbox could not start Jupyter kernels (no
-   sockets), so the notebooks were executed in-process by the build scripts.
+4. `jupyter nbconvert --execute` for every notebook. **Done on ICER on Dec 2, 2026** in the item-1 jobs:
+   the lecture, the AI audit and its key, and the lab solutions all ran through Jupyter kernels with no
+   errors. The student lab (`W5_Lab_Architectures.ipynb`) was not executed: its exercise cells are left
+   for students, and the solutions notebook covers the same code.
 5. The RISE deck in `jupyterlab_rise` on the MPS 1030 projector (two-panel figures, the wide EGNN table).
 6. Copy `instructor/aq15_leaderboard_labels.npz` to the research space (group-readable by instructors
    only).
